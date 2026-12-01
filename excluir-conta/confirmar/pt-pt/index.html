@@ -2,6 +2,7 @@
 <html class="scroll-smooth" lang="pt-PT">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://oalquimista-api-dotnet-production.up.railway.app; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <!-- Esta URL carrega o token de exclusão: sem analytics e sem Referer. -->
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,10 +19,10 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script src="../../../assets/js/tailwind-config.js"></script>
   <link rel="stylesheet" href="../../../assets/css/theme.css" />
   <noscript><style>.reveal-section{opacity:1 !important;transform:none !important}</style></noscript>
+  <!-- Por último: o CDN injetava o Tailwind no fim do head, então utilitários vencem theme.css e <style> da página. -->
+  <link rel="stylesheet" href="../../../assets/css/tailwind.css" />
 </head>
 <body class="bg-surface font-body-md text-on-surface">
 <div class="noise-overlay"></div>

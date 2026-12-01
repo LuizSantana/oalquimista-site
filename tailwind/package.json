@@ -1,0 +1,13 @@
+{
+  "name": "oalquimista-site-css",
+  "private": true,
+  "description": "Gera assets/css/tailwind.css (CSS estático) pra não depender de cdn.tailwindcss.com em runtime.",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i input.css -o ../assets/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "0.1.1",
+    "@tailwindcss/forms": "0.5.10",
+    "tailwindcss": "3.4.17"
+  }
+}

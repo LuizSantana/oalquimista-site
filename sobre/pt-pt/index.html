@@ -11,6 +11,7 @@
   </script>
 
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.google.com https://*.google.com.br https://*.google.pt; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OAlquimista — Sobre a app</title>
   <meta name="description" content="Conheça o OAlquimista: o seu livro de receitas pessoal, com Modo Cozinha, importação inteligente e planeador de refeições." />
@@ -36,10 +37,10 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script src="../../assets/js/tailwind-config.js"></script>
   <link rel="stylesheet" href="../../assets/css/theme.css" />
   <noscript><style>.reveal-section{opacity:1 !important;transform:none !important}</style></noscript>
+  <!-- Por último: o CDN injetava o Tailwind no fim do head, então utilitários vencem theme.css e <style> da página. -->
+  <link rel="stylesheet" href="../../assets/css/tailwind.css" />
 </head>
 <body class="bg-surface font-body-md text-on-surface">
 <div class="noise-overlay"></div>

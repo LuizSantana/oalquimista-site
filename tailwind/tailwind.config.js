@@ -1,8 +1,11 @@
 // Design tokens from Documents/mockups/DESIGN_Site.md ("Culinary Alchemy").
-// Shared across every page so the Tailwind CDN JIT compiler resolves the
-// same custom color/spacing/type scale everywhere — one file instead of
-// pasting this block into every HTML page.
-tailwind.config = {
+// Config do build estático do Tailwind (npm run build, nesta pasta): gera
+// assets/css/tailwind.css, que as páginas carregam via <link>. Antes isso era
+// resolvido em runtime por cdn.tailwindcss.com (sem SRI, sem versão fixa).
+// Mudou uma classe ou token? Rode o build e commite o CSS gerado.
+module.exports = {
+  content: ["../*.html", "../*/index.html", "../*/*/index.html", "../*/*/*/index.html", "../assets/js/**/*.js"],
+  plugins: [require("@tailwindcss/forms"), require("@tailwindcss/container-queries")],
   darkMode: "class",
   theme: {
     extend: {
