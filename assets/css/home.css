@@ -1,0 +1,39 @@
+/* Home nova: aparelhos sobrepostos no hero, passos numerados, listas de plano.
+   Só o que o Tailwind não cobre. */
+.home-hero { background:
+  radial-gradient(60% 50% at 80% 30%, rgba(245,158,11,.14), transparent 70%),
+  radial-gradient(40% 40% at 10% 0%, rgba(217,119,6,.08), transparent 70%); }
+
+.home-glow { position:absolute; width:520px; height:520px; border-radius:50%;
+  background: radial-gradient(circle, rgba(245,158,11,.28), transparent 68%); filter: blur(30px); }
+
+.phone { margin:0; border-radius:38px; padding:9px; background:#0c0a09;
+  border:1px solid rgba(245,158,11,.28);
+  box-shadow: 0 40px 80px -20px rgba(0,0,0,.85), 0 0 60px -10px rgba(245,158,11,.18); }
+.phone img { display:block; width:100%; height:auto; border-radius:30px; }
+.phone-back { position:absolute; width:min(250px,42vw); left:6%; top:8%; transform:rotate(-6deg); opacity:.95; }
+.phone-front { position:relative; width:min(290px,50vw); margin-left:18%; transform:rotate(3deg); z-index:2; }
+.phone-solo { width:min(300px,70vw); }
+
+@media (max-width: 1023px) {
+  .phone-back { left:4%; }
+  .phone-front { margin-left:22%; }
+}
+@media (max-width: 520px) {
+  .phone-back { display:none; }
+  .phone-front { margin-left:0; }
+}
+
+.step-mark { font-family:"Playfair Display", serif; font-size:72px; line-height:1; font-weight:700;
+  color:rgba(245,158,11,.55); margin:0; }
+
+.feature-row { border-top:1px solid rgba(245,158,11,.18); padding-top:20px; }
+
+.plan { background:#1d1b1a; border:1px solid rgba(83,68,52,.6); }
+.plan-plus { background:linear-gradient(160deg, rgba(245,158,11,.10), rgba(29,27,26,1) 55%);
+  border-color:rgba(245,158,11,.45); box-shadow:0 30px 70px -30px rgba(245,158,11,.25); }
+.plan-list li { position:relative; padding-left:22px; }
+.plan-list li::before { content:""; position:absolute; left:0; top:.6em; width:8px; height:8px;
+  border-radius:50%; background:#f59e0b; }
+
+:focus-visible { outline:2px solid #ffc174; outline-offset:3px; }

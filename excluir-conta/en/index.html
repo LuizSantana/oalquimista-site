@@ -106,14 +106,14 @@
       <form id="delete-form" class="space-y-4" novalidate>
         <div>
           <label class="font-label-md text-label-md text-on-surface-variant block mb-2" for="email">Account email</label>
-          <input class="w-full rounded-lg border border-outline-variant/30 bg-white/70 px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/40" type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+          <input class="w-full rounded-lg border border-outline-variant/30 bg-surface-container/70 px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/40" type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
         </div>
         <div style="position:absolute; left:-9999px" aria-hidden="true">
           <label for="website">Website</label>
           <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
         </div>
         <div class="cf-turnstile" data-sitekey="0x4AAAAAAD8sSMw_-k2XK-vh"></div>
-        <button class="w-full rounded-lg bg-error text-white font-label-md text-label-md py-3 hover:opacity-90 transition-opacity" type="submit" id="submit-button">Send deletion link</button>
+        <button class="w-full rounded-lg bg-error text-on-error font-label-md text-label-md py-3 hover:opacity-90 transition-opacity" type="submit" id="submit-button">Send deletion link</button>
         <p id="status" class="text-body-md" role="status" aria-live="polite"></p>
       </form>
     </section>
