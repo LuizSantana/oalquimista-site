@@ -54,6 +54,11 @@
   const ACCOUNT_API_BASE = "https://oalquimista-api-dotnet-production.up.railway.app/v1/account";
   const params = new URLSearchParams(window.location.search);
   const token = params.get("token");
+  // O token de exclusão não deve ficar na barra de endereço nem no histórico
+  // do navegador depois de lido (dispositivo compartilhado, sync de histórico).
+  if (token && window.history.replaceState) {
+    window.history.replaceState(null, "", window.location.pathname);
+  }
   const confirmArea = document.getElementById("confirm-area");
   const noToken = document.getElementById("no-token");
   const status = document.getElementById("status");
